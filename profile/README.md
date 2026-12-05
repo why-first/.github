@@ -11,9 +11,9 @@ The name is a pun. **W** is for What, **H** is for How and **Y** is for Why, and
 | Repository | What it is |
 |---|---|
 | [why](https://github.com/why-first/why) | The Why specification: artifact schemas, reference rules, conformance examples |
-| why-mcp | An MCP server that lets coding agents search and navigate the Why of one or more repositories (coming soon) |
-| why-rules | Rules that check a repository against the specification (coming soon) |
-| agent-feedback-mcp | Structured feedback from coding agents on how well a repository works for them (coming soon) |
+| [why-mcp](https://github.com/why-first/why-mcp) | An MCP server that lets coding agents search and navigate the Why of one or more repositories |
+| [why-rules](https://github.com/why-first/why-rules) | A Please Behave ruleset that checks a repository against the specification |
+| [agent-feedback-mcp](https://github.com/why-first/agent-feedback-mcp) | An MCP server that collects structured feedback from coding agents on how well a repository works for them |
 
 ## Start here
 
